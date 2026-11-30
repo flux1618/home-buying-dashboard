@@ -1,7 +1,7 @@
 {
-  "content_sha256": "a77fbbf4e2ab6f3c85961636710914853e20c913a4d15025830362385377fd96",
+  "content_sha256": "ff549be027e3dbfe6f8a82421fe307513c658adfc75e64ffb411d6f8a541acba",
   "failed_pages": [],
-  "fetched_at": "2026-11-29T14:22:57.351856Z",
+  "fetched_at": "2026-11-30T17:05:58.386119Z",
   "field_list": [
     "tax_pin",
     "assessed_value",
