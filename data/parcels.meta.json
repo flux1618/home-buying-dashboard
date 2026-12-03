@@ -1,7 +1,7 @@
 {
-  "content_sha256": "f1fc8c1fbda4fb263003b3297f636dcd107538bf946181f7765a2edb23311238",
+  "content_sha256": "3f0ca160db97148a480049105764625dd188716ac94fa9415c4a53993767f91b",
   "failed_pages": [],
-  "fetched_at": "2026-12-01T23:59:52.007045Z",
+  "fetched_at": "2026-12-03T05:14:56.503791Z",
   "field_list": [
     "tax_pin",
     "assessed_value",
@@ -24,7 +24,7 @@
     "page_size": 1000,
     "supports_pagination": true
   },
-  "row_count": 35497,
+  "row_count": 35495,
   "scope_note": "Spartanburg city residential parcels; not a county-wide archive.",
   "scope_where": "City = 'SPARTANBURG' AND LandUse LIKE 'RESIDENTIAL%'",
   "service_version": 11.5,
